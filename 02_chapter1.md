@@ -37,6 +37,17 @@ The results of the study will benefit the following:
 * **The Local Community of Calbayog City:** This study ensures that the convention center becomes an adaptable, culturally relevant, and universally accessible civic asset that supports local creative industries, civic organizations, and community assemblies. 
 * **Interior Design Professionals and Future Researchers:** This study provides a practical, research-based guide for renovating provincial convention facilities without structural changes, offering a clear reference that future designers and researchers can replicate and explore in greater depth.
 
+### Global and Sustainable Development Significance (UN SDGs)
+Beyond local and institutional beneficiaries, this study is anchored in the **United Nations Sustainable Development Goals (SDGs)**, demonstrating how evidence-based interior design and civic adaptive reuse contribute to sustainable development:
+
+* **Primary Anchor — SDG 11: Sustainable Cities and Communities:**
+  * **Target 11.4 (Safeguarding Cultural and Natural Heritage):** Protects and celebrates Eastern Visayas cultural identity by translating Basey *banig* geometric weaves, *tikog* grass textures, Calbayog waterfall fluid forms, and Hadang festival iconography into permanent, high-performance acoustic surfaces and spatial features rather than disposable, ad-hoc decorations.
+  * **Target 11.7 (Universal Access to Safe and Inclusive Public Spaces):** Ensures the 840-sqm civic facility adheres strictly to Batas Pambansa Bilang 344 (BP 344 Accessibility Law), RA 9514 (Fire Code), and universal design principles, providing barrier-free circulation, dedicated accessible seating, and equitable spatial accommodation for persons with disabilities (PWDs), senior citizens, and general civic delegations.
+
+* **Core Technical & Infrastructural Anchor — SDG 9: Industry, Innovation, and Infrastructure:**
+  * **Target 9.4 (Upgrading and Retrofitting Public Infrastructure for Resource-Use Efficiency):** Fosters sustainable civic architecture through interior adaptive reuse and environmental retrofitting. Instead of high-cost, carbon-intensive structural demolition, the study modernizes the existing 2009 facility by dramatically improving indoor environmental quality (IEQ), resolving acoustic reverberation ($RT_{60}$ reduced from $2.53\text{ s}$ to normative speech intelligibility of $0.8\text{–}1.2\text{ s}$), and optimizing operational efficiency.
+  * **Target 9.1 (Resilient and Reliable Civic Infrastructure):** Introduces innovative, non-structural spatial infrastructure (demountable staging, agile FF&E on transport dollies, overhead rigging tracks) that expands the facility's multi-functional capacity and accelerates room changeover speed.
+
 ---
 
 ## Scope and Limitations of the Study
