@@ -1,6 +1,6 @@
 # Official Thesis Title
 
-> **SPATIAL UTILIZATION ANALYSIS AND EVIDENCE-BASED INTERIOR DESIGN INTERVENTIONS FOR THE CALBAYOG CULTURAL CONVENTION CENTER: OPTIMIZING SPATIAL ADAPTABILITY AND SAMAR HERITAGE INTEGRATION FOR FLEXIBLE EVENT ENVIRONMENTS, HINAY-LA ST., BRGY. CAPOOCAN, CALBAYOG CITY, SAMAR**
+> **SPATIAL UTILIZATION ANALYSIS AND EVIDENCE-BASED INTERIOR DESIGN INTERVENTIONS FOR THE CALBAYOG CULTURAL CONVENTION CENTER: ENHANCING OPERATIONAL EFFICIENCY AND SAMAR HERITAGE INTEGRATION**
 
 ---
 
@@ -12,9 +12,9 @@ The finalized title consists of four scientifically formulated, interconnected c
 | :--- | :--- | :--- | :--- |
 | **"SPATIAL UTILIZATION ANALYSIS"** | Establishes the empirical diagnostic phase. Replaces speculative assumptions with a systematic audit of actual venue usage patterns, user density, and spatial inefficiencies. | **SOP Q1 & Objective 1:** Evaluates baseline operational conditions, IEQ (thermal, acoustic $RT_{60} = 2.53\text{ s}$, lighting), and turnaround bottlenecks across the longitudinal 127-event audit ledger (2014–2026), live event shadowing (Protocol B), and archival photo traces (Protocol C). | Applied Design Research (Groat & Wang, 2013; Zeisel, 2006). Directly feeds Chapter 4 (Sections 4.1, 4.2, and 4.3). |
 | **"AND EVIDENCE-BASED INTERIOR DESIGN INTERVENTIONS"** | Establishes the interior design synthesis phase. Design decisions (clearances, FF&E mobility, finishes, staging) are rigorously justified by empirical data, statutory codes (PD 1096, BP 344, RA 9514), and acoustic NRC ratings. | **SOP Thesis Statement & Scope:** Directly fulfills the overarching research aim: *"develop evidence-based interior design interventions that optimize spatial versatility, setup turnaround, and cultural identity."* | Evidence-Based Design (Hamilton & Watkins, 2009; Preiser & Vischer, 2005). Directly feeds Chapter 4 (Section 4.5) and Chapter 5. |
-| **"FOR THE CALBAYOG CULTURAL CONVENTION CENTER... HINAY-LA ST., BRGY. CAPOOCAN, CALBAYOG CITY, SAMAR"** | Pinpoints the statutory civic facility and precise geographic locale under university research title standards. | **SOP Context & Scope of the Study:** Focuses strictly on the 840 sqm interior envelope (711 sqm Main Plenary Hall + 129 sqm Lobby Concourse) officially chartered by the City Government of Calbayog as a civic and cultural convention hub. | Research Environment (Chapter 3 Locale, Section 3.1 & Section 4.1.1). |
-| **"OPTIMIZING SPATIAL ADAPTABILITY"** | Encompasses modular furniture mobility, scalable demountable staging, mobile exhibition screens, and repeatable layout typologies adaptable from 50 to 500 occupants. | **SOP Q1.2, Q2 & Objective 2:** Formulating the 4 operational spatial typologies (Plenary, Classroom, Banquet, and Expo in Zero-Stage Flat-Floor Mode) to compress turnaround times from 4–8+ hours down to < 45–90 minutes. | Affordance Theory (Gibson, 1979); Spatial Modularity (Ayuba & Agah, 2017). Directly feeds Chapter 4 (Sections 4.5.2 & 4.5.3). |
-| **"AND SAMAR HERITAGE INTEGRATION FOR FLEXIBLE EVENT ENVIRONMENTS"** | Synthesizes regional Samar artisanal craft with Calbayog municipal identity within multi-scale, corporate-neutral, flame-retardant commercial acoustic finishes. | **SOP Q3.1, Q3.2 & Objective 3:** Abstracting Basey *banig* weaving patterns, *tikog* grass textures, Calbayog waterfall fluid forms, and Hadang festival kinetic rooster motifs into functional acoustic panels ($NRC \ge 0.75$), suspended ceiling baffles ($NRC \ge 0.85$), and terrazzo LVT flooring. | Theory of Place Attachment (Scannell & Gifford, 2010); Vernacular Abstraction (Del Monte, 2024). Directly feeds Chapter 4 (Section 4.4 and Section 4.5.4). |
+| **"FOR THE CALBAYOG CULTURAL CONVENTION CENTER"** | Pinpoints the statutory civic facility and municipal locale. *(Street/barangay address—Hinay-la St., Brgy. Capoocan, Calbayog City, Samar—is documented in the Research Environment and can be appended if required by department title-page policy.)* | **SOP Context & Scope of the Study:** Focuses strictly on the 840 sqm interior envelope (711 sqm Main Plenary Hall + 129 sqm Lobby Concourse) officially chartered by the City Government of Calbayog as a civic and cultural convention hub. | Research Environment (Chapter 3 Locale, Section 3.1 & Section 4.1.1). |
+| **"ENHANCING OPERATIONAL EFFICIENCY"** | Encompasses Indoor Environmental Quality (IEQ) optimization, modular furniture mobility, scalable demountable staging, repeatable layout typologies (50–500 pax), and accelerated room changeover workflows. | **SOP Q1.1, Q1.2, Q2 & Objectives 1–2:** Addresses acoustic/thermal/lighting deficiencies and formulates the 4 operational spatial typologies (Plenary, Classroom, Banquet, and Expo in Zero-Stage Flat-Floor Mode) to compress projected turnaround times from 4–12+ hours toward target benchmarks. | Affordance Theory (Gibson, 1979); Actor-Network Theory (Latour, 2005); Spatial Modularity (Ayuba & Agah, 2017). Directly feeds Chapter 4 (Sections 4.2, 4.3, 4.5.2 & 4.5.3). |
+| **"AND SAMAR HERITAGE INTEGRATION"** | Synthesizes regional Samar artisanal craft with Calbayog municipal identity within multi-scale, corporate-neutral, flame-retardant commercial acoustic finishes. | **SOP Q3.1, Q3.2 & Objective 3:** Abstracting Basey *banig* weaving patterns, *tikog* grass textures, Calbayog waterfall fluid forms, and Hadang festival kinetic rooster motifs into functional acoustic panels ($NRC \ge 0.75$), suspended ceiling baffles ($NRC \ge 0.85$), and terrazzo LVT flooring. | Theory of Place Attachment (Scannell & Gifford, 2010); Vernacular Abstraction (Del Monte, 2024). Directly feeds Chapter 4 (Section 4.4 and Section 4.5.4). |
 
 ---
 
@@ -52,13 +52,9 @@ The finalized title consists of four scientifically formulated, interconnected c
                                   THESIS TITLE:
                 SPATIAL UTILIZATION ANALYSIS AND EVIDENCE-BASED 
                     INTERIOR DESIGN INTERVENTIONS FOR THE 
-                     CALBAYOG CULTURAL CONVENTION CENTER: 
-                    OPTIMIZING SPATIAL ADAPTABILITY AND 
-                         SAMAR HERITAGE INTEGRATION 
-                       FOR FLEXIBLE EVENT ENVIRONMENTS, 
-                                 HINAY-LA ST., 
-                                BRGY. CAPOOCAN, 
-                              CALBAYOG CITY, SAMAR
+                      CALBAYOG CULTURAL CONVENTION CENTER:
+                     ENHANCING OPERATIONAL EFFICIENCY AND 
+                          SAMAR HERITAGE INTEGRATION
 
 
 
