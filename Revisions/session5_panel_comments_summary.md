@@ -19,29 +19,29 @@ This document consolidates every actionable revision and recommendation raised b
 
 ## Workstream 1: Research Methodology, Statistics & Theoretical Framework
 
-- [ ] **Update Sample Size Formula from Slovin's to Yamane** — **`NEW`**
+- [x] **Update Sample Size Formula from Slovin's to Yamane** — **`NEW`**
   - **Panelist & Timestamp:** Panelist 1 (Male) · `[00:23–01:01]`
   - **Action:** Replace references to Slovin's formula with **Yamane's formula** (the panelist noted that while the numerical difference is slight, Slovin's is applied to products whereas Yamane is the updated standard for human populations).
   - **Affected Files:** [32_Respondents.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/32_Respondents.md), [35_Data Analysis.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/35_Data%20Analysis.md), [04_chapter4_data_presentation.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/04_chapter4_data_presentation.md), [00_References](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/00_References)
 
-- [ ] **Clarify Interconnection of the Three Theories & Separate Theoretical vs. Conceptual Framework** — **`NEW`** *(expands `revisions.md` Item 22)*
+- [x] **Clarify Interconnection of the Three Theories & Separate Theoretical vs. Conceptual Framework** — **`NEW`** *(expands `revisions.md` Item 22)*
   - **Panelist & Timestamp:** Panelist 1 (Male) · `[02:14–05:55]`, `[36:14–38:38]`
   - **Action:**
     1. Clearly explain the relationship among the three theories in relatable, accessible terms: **Actor-Network Theory (ANT)** represents the space/non-human actants "talking to" or acting on the user; **Affordance Theory** represents the user's perception/impression of what the space affords (forming a give-and-take symbiosis); and **Theory of Place Attachment** functions as an assisting/supporting theory (cultural finishes and identity).
     2. Separate the **Theoretical Framework** from the **Conceptual Framework**: the current diagram includes research variables, data, and interventions (making it a Conceptual Framework). Build a dedicated **Theoretical Framework** showing *only* the three theories and how their existing components connect—without interventions or empirical variables.
   - **Affected Files:** [21_theoretical_conceptual.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/21_theoretical_conceptual.md), [20_RRL.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/20_RRL.md)
 
-- [ ] **Insert Theoretical Alignment Matrix (Latour's Actants & Gibson's Affordances → Survey Clusters B, C, E)** — **`IN revisions.md`** *(Item 22 & Item 9)*
+- [x] **Insert Theoretical Alignment Matrix (Latour's Actants & Gibson's Affordances → Survey Clusters B, C, E)** — **`IN revisions.md`** *(Item 22 & Item 9)*
   - **Panelist & Timestamp:** Panelist 3 (Sir Herb) · `[34:13–35:23]` · Clarified by Panelist 1 (Male) · `[36:14–38:38]`
   - **Action:** Insert a **Theoretical Alignment Matrix** explicitly mapping **Latour's non-human actants** and **Gibson's affordances** to your **survey items in Clusters B, C, and E** (suggested placement in Chapter 2 or Chapter 3). Also fix the figure numbering typo (`Figure 2-18000`) spotted nearby.
   - **Affected Files:** [21_theoretical_conceptual.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/21_theoretical_conceptual.md), [33_Instruments.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/33_Instruments.md), [35_Data Analysis.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/35_Data%20Analysis.md)
 
-- [ ] **Experiment with Hybrid Thematic Analysis** — **`NEW`**
+- [x] **Experiment with Hybrid Thematic Analysis** — **`NEW`**
   - **Panelist & Timestamp:** Panelist 1 (Male) · `[05:56–07:25]`
   - **Action:** Upgrade from standard inductive Braun & Clarke thematic analysis (described as "surface-level" for a 3-theory study) to **Hybrid Thematic Analysis**. Use the established **components of your three theories** as deductive anchor categories and pull key scenarios/phrases from your interview transcripts directly into those theoretical components so all three theories are segregated yet clearly linked.
   - **Affected Files:** [35_Data Analysis.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/35_Data%20Analysis.md), [04_chapter4_data_presentation.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/04_chapter4_data_presentation.md)
 
-- [ ] *(Minor / Verification Note)* **Document Outlier Check for 8-Point Acoustic Zoning** — **`NEW`**
+- [x] *(Minor / Verification Note)* **Document Outlier Check for 8-Point Acoustic Zoning** — **`NEW`**
   - **Panelist & Timestamp:** Panelist 1 (Male) · `[01:01–02:14]`
   - **Action:** After checking your 8-point reverberation map (Stage, Middle, End, Lobby), Panelist 1 concluded there are likely no outliers due to point proximity. Add a brief 1-sentence methodological note confirming the 8-point acoustic dataset was screened for outliers (none significant) alongside your median/midpoint reporting.
   - **Affected Files:** [35_Data Analysis.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/35_Data%20Analysis.md), [04_chapter4_data_presentation.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/04_chapter4_data_presentation.md)
@@ -50,7 +50,7 @@ This document consolidates every actionable revision and recommendation raised b
 
 ## Workstream 2: Manuscript Content, Structure & APA 7th Formatting
 
-- [ ] **Reorganize Chapter 2 (RRL) Around Themes & Add an Integrated Synthesis** — **`NEW`**
+- [x] **Reorganize Chapter 2 (RRL) Around Themes & Add an Integrated Synthesis** — **`NEW`**
   - **Panelist & Timestamp:** Panelist 3 (Sir Herb) · `[15:23–16:05]`
   - **Action:** Restructure Chapter 2 around core themes—especially **spatial modularity** and **acoustic performance**. Move away from standalone author-by-author summaries by concluding with an **integrated synthesis** that weaves all reviewed literature together in alignment with APA 7th standards.
   - **Affected Files:** [20_RRL.md](file:///C:/Users/Trina/OneDrive/Desktop/thesis%201/New%20Thesis/20_RRL.md)

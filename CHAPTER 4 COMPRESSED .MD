@@ -293,7 +293,7 @@ Pooling on-site measurements across the 13 audited events establishes the physic
 Research Question 1.1 evaluates the baseline indoor environmental quality (IEQ) of the Calbayog Cultural Convention Center, focusing on attendee comfort, thermal ventilation, speech intelligibility, and seating ergonomics.
 
 ### 4.3.1. Demographic and Event Attendance Profile of Survey Respondents (N = 100)
-Structured survey questionnaires were administered to N = 100 verified attendees who have participated in gatherings inside the facility. Pre-testing demonstrated outstanding reliability, yielding a Cronbach's alpha of **alpha = 0.9469** (composite cross-instrument reliability of alpha = 0.9436), satisfying quota sampling requirements under Slovin's formula. Table 4.6 details the demographic cross-section:
+Structured survey questionnaires were administered to N = 100 verified attendees who have participated in gatherings inside the facility. Pre-testing demonstrated outstanding reliability, yielding a Cronbach's alpha of **alpha = 0.9469** (composite cross-instrument reliability of alpha = 0.9436), satisfying human-population quota sampling requirements under Yamane's (1967) formula. Table 4.6 details the demographic cross-section:
 
 #### Table 4.6. Demographic & Event Attendance Profile Matrix of Survey Respondents (N = 100)
 *Empirical distribution of public attendee survey respondents across demographic and operational parameters.*

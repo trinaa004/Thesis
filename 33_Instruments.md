@@ -17,6 +17,8 @@ The questionnaire will utilize a combination of 5-point Likert scales (ranging f
 * Section E: Overhead Ceiling Plane & Rigging Adaptability (SPOP Q3.1): Measures perceived importance of flexible ceiling track systems, motorized truss hoists, acoustic drapes, and adjustable ambient lighting.
 * Section F: Programmatic Parameters & Future-Proof Specifications (SPOP Q2 & Q3.1): Evaluates expectations regarding modular layout typologies (Plenary, Classroom, Banquet, Exhibition), smart technology integration, universal accessibility (BP 344 / ADA), and sustainable acoustic material durability.
 
+*(Theoretical Alignment Note: In direct accordance with the **Theoretical Alignment Matrix** established in Chapter 2 [Table 2.1], Survey Clusters B, C, and E operationalize **Latour's [1996, 2005] Actor-Network Theory** [non-human actant friction and technical network re-assembly] and **Gibson's [1979] Environmental Affordance Theory** [denied vs. re-engineered cognitive, ergonomic, and physical action possibilities], while Survey Cluster D and Item F3 operationalize the assisting **Theory of Place Attachment** [Scannell & Gifford, 2010; Person–Process–Place cultural bonding].)*
+
 ## 2. Semi-Structured Interviews
 A qualitative semi-structured interview guide will be developed to explore nuanced insights from key event planners and venue operators. The open-ended questions will focus on specific operational workflows, physical challenges encountered during event setup and teardown, desired acoustic and lighting controls, and cultural and natural heritage expression in public venues.
 
